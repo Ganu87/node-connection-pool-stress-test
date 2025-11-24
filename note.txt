@@ -1,0 +1,56 @@
+ab -n 2000 -c 200 http://localhost:3001/user
+>> 
+This is ApacheBench, Version 2.3 <$Revision: 1923142 $>
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/      
+
+Benchmarking localhost (be patient)
+Completed 200 requests
+Completed 400 requests
+Completed 600 requests
+Completed 800 requests
+Completed 1000 requests
+Completed 1200 requests
+Completed 1400 requests
+Completed 1600 requests
+Completed 1800 requests
+Completed 2000 requests
+Finished 2000 requests
+
+
+Server Software:
+Server Hostname:        localhost
+Server Port:            3001
+
+Document Path:          /user
+Document Length:        137 bytes
+
+Concurrency Level:      200
+Time taken for tests:   12.678 seconds
+Complete requests:      2000
+Failed requests:        1935
+   (Connect: 0, Receive: 0, Length: 1935, Exceptions: 0)
+Total transferred:      693359 bytes
+HTML transferred:       277359 bytes
+Requests per second:    157.75 [#/sec] (mean)
+Time per request:       1267.834 [ms] (mean)
+Time per request:       6.339 [ms] (mean, across all concurrent requests)
+Transfer rate:          53.41 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       4
+Processing:   153 1222 250.1   1184    2527
+Waiting:       23 1144 258.9   1113    2457
+Total:        154 1223 250.1   1184    2528
+
+Percentage of the requests served within a certain time (ms)
+  50%   1184
+  66%   1243
+  75%   1288
+  80%   1352
+  90%   1558
+  95%   1729
+  98%   1991
+  99%   2076
+ 100%   2528 (longest request)
